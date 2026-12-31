@@ -383,63 +383,97 @@ The project was developed using Git and GitHub for version control and team coll
 
 ## 🌿 Git & GitHub
 
-Git was used throughout the project to track changes and collaborate between team members.
+Git was used throughout the project to track changes and manage version control.
 
-**Repository:** https://github.com/AbdelazemAlaaEldin/library_management_system
+**Repository:** [khaledassem22/library-management-system](https://github.com/khaledassem22/library-management-system)
 
 ---
 
 ## ⚙️ Installation
 
 1. **Clone the repository**
+
    ```bash
-   git clone https://github.com/AbdelazemAlaaEldin/library_management_system.git
+   git clone https://github.com/khaledassem22/library-management-system.git
    ```
+
 2. **Enter the project directory**
+
    ```bash
-   cd library_management_system
+   cd library-management-system
    ```
+
 3. **Create a virtual environment**
+
    ```bash
    python -m venv .venv
    ```
-4. **Activate the virtual environment**
-   ```bash
-   # Windows
-   .venv\Scripts\activate
 
-   # Git Bash
+4. **Activate the virtual environment**
+
+   **Windows (Git Bash):**
+   ```bash
    source .venv/Scripts/activate
    ```
+
+   **Windows (PowerShell):**
+   ```powershell
+   .venv\Scripts\Activate.ps1
+   ```
+
+   **Linux / macOS:**
+   ```bash
+   source .venv/bin/activate
+   ```
+
 5. **Install dependencies**
+
    ```bash
    pip install -r requirements.txt
    ```
+
 6. **Apply database migrations**
+
    ```bash
    python manage.py migrate
    ```
+
 7. **Create a superuser**
+
    ```bash
    python manage.py createsuperuser
    ```
+
 8. **Run the development server**
+
    ```bash
    python manage.py runserver
    ```
-   Then open the local development server URL in your browser.
+
+   Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) in your browser.
 
 ---
 
 ## 👨‍🏫 Django Admin
 
-Access the administration panel at `/admin/` using the superuser account created during installation. From there, librarians can manage books and loans.
+Access the administration panel at `/admin/` using the superuser account created during installation.
+
+From the Django Admin panel, authorized librarians can manage books, loans, and other administrative data.
 
 ---
 
 ## 📋 Requirements
 
-Project dependencies are listed in `requirements.txt`. The main framework used is **Django**.
+Project dependencies are listed in `requirements.txt`.
+
+The main framework and technologies used include:
+
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
+- SQLite
 
 ---
 
@@ -486,5 +520,6 @@ The core Library Management System workflow has been implemented and tested:
 
 ---
 
-<p align="center"><i>📚 The Reading Room — A whole world, one little card.</i><br>
-A library management system built with Django, designed to make discovering, borrowing, and returning books simple and enjoyable.</p>
+*📚 The Reading Room — A whole world, one little card.*
+
+A library management system built with Django, designed to make discovering, borrowing, and returning books easier.
